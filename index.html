@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio interactif d’Erwan Zouaoui — Trader confirmé (financé sur FTMO), co-fondateur du bot de trading Axia, étudiant à la prestigieuse Eugenia School (Bachelor AI Applied to business)."
+    />
+    <title>Erwan Zouaoui — Portfolio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="topbar" role="banner">
+      <div class="container topbar__inner">
+        <a class="brand" href="#home" aria-label="Retour en haut de page">
+          <span class="brand__mark" aria-hidden="true">EZ</span>
+          <span class="brand__text">Erwan Zouaoui</span>
+        </a>
+
+        <nav class="nav" aria-label="Navigation principale">
+          <a class="nav__link" href="#a-propos">À propos</a>
+          <a class="nav__link" href="#parcours">Parcours</a>
+          <a class="nav__link" href="#competences">Compétences</a>
+          <a class="nav__link" href="#projets">Projets</a>
+          <a class="nav__link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <button
+            class="btn btn--ghost"
+            id="themeToggle"
+            type="button"
+            aria-label="Basculer le thème"
+            aria-pressed="false"
+            title="Mode sombre"
+          >
+            <span class="btn__icon" aria-hidden="true">◐</span>
+            <span class="btn__text">Thème</span>
+          </button>
+          <a class="btn btn--primary" href="#contact">Me contacter</a>
+          <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span class="burger__bar" aria-hidden="true"></span>
+            <span class="burger__bar" aria-hidden="true"></span>
+            <span class="burger__bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobileMenu" id="mobileMenu" hidden>
+        <div class="container mobileMenu__inner">
+          <a class="mobileMenu__link" href="#a-propos">À propos</a>
+          <a class="mobileMenu__link" href="#parcours">Parcours</a>
+          <a class="mobileMenu__link" href="#competences">Compétences</a>
+          <a class="mobileMenu__link" href="#projets">Projets</a>
+          <a class="mobileMenu__link" href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__text">
+            <p class="eyebrow">Paris & périphérie • Financé sur FTMO • Trading & IA appliquée</p>
+            <h1 class="title">
+              Erwan Zouaoui
+              <span class="title__sub">Co-fondateur d’Axia • Trader confirmé (financé sur FTMO)</span>
+            </h1>
+            <p class="lead">
+              Co-fondateur de <strong>Axia</strong>, trader confirmé financé sur <strong>FTMO</strong>, je suis étudiant à la
+              <strong>prestigieuse Eugenia School</strong> (Bachelor <strong>AI Applied to business</strong>). Avant cela, j’ai
+              effectué deux années de licence en physique à l’<strong>UPEC</strong>.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#projets">Voir mes projets</a>
+              <button class="btn btn--ghost" id="openAxia" type="button">
+                Découvrir Axia
+              </button>
+            </div>
+
+            <ul class="badges" aria-label="Points clés">
+              <li class="badge">Financé sur FTMO</li>
+              <li class="badge">Bot de trading: Axia</li>
+              <li class="badge">Physique → Data/IA</li>
+            </ul>
+          </div>
+
+          <aside class="heroCard" aria-label="Carte contact rapide">
+            <div class="heroCard__top">
+              <div class="avatar" aria-hidden="true">EZ</div>
+              <div>
+                <p class="heroCard__name">Erwan Zouaoui</p>
+                <p class="heroCard__role">Co-fondateur d’Axia • Trader confirmé (FTMO) • Étudiant à Eugenia School</p>
+              </div>
+            </div>
+
+            <div class="heroCard__rows">
+              <div class="row">
+                <span class="row__label">Téléphone</span>
+                <div class="row__value">
+                  <a href="tel:+33762654830">07 62 65 48 30</a>
+                  <button class="iconBtn" type="button" data-copy="+33762654830" aria-label="Copier le téléphone">
+                    Copier
+                  </button>
+                </div>
+              </div>
+              <div class="row">
+                <span class="row__label">Email</span>
+                <div class="row__value">
+                  <a href="mailto:drolldetrol@gmail.com">drolldetrol@gmail.com</a>
+                  <button class="iconBtn" type="button" data-copy="drolldetrol@gmail.com" aria-label="Copier l’email">
+                    Copier
+                  </button>
+                </div>
+              </div>
+              <div class="row">
+                <span class="row__label">LinkedIn</span>
+                <div class="row__value">
+                  <a
+                    href="https://www.linkedin.com/in/erwan-zouaoui-39843b2b7"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Profil
+                  </a>
+                  <button
+                    class="iconBtn"
+                    type="button"
+                    data-copy="https://www.linkedin.com/in/erwan-zouaoui-39843b2b7"
+                    aria-label="Copier le lien LinkedIn"
+                  >
+                    Copier
+                  </button>
+                </div>
+              </div>
+              <div class="row">
+                <span class="row__label">Adresse</span>
+                <div class="row__value">
+                  <span>82 avenue Parmentier</span>
+                </div>
+              </div>
+            </div>
+
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="a-propos">
+        <div class="container">
+          <div class="section__head">
+            <h2>À propos</h2>
+            <p>Un profil hybride: rigueur scientifique, exécution en trading, et orientation produit.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <h3>Ce que je fais</h3>
+              <p>
+                Je travaille sur des stratégies de trading, l’automatisation (bots), et l’analyse de données pour
+                améliorer la prise de décision et la gestion du risque.
+              </p>
+              <p class="muted">
+                Co-fondateur de <strong>Axia</strong> • Trader confirmé financé sur <strong>FTMO</strong> • Ex étudiant en physique.
+              </p>
+              <ul class="list">
+                <li>Recherche & exécution disciplinée</li>
+                <li>Automatisation & monitoring</li>
+                <li>Approche métrique (journal, KPIs, drawdown)</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Ce que je vise</h3>
+              <p>
+                Construire des systèmes robustes et scalables, où la performance vient d’un processus clair:
+                hypothèse → test → exécution → itération.
+              </p>
+              <p class="muted">
+                Note: ce portfolio présente mon parcours. Rien ici ne constitue un conseil financier.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>En une phrase</h3>
+              <p class="quote">
+                « La performance est un effet secondaire d’un système bien conçu. »
+              </p>
+              <div class="chips" aria-label="Centres d’intérêt">
+                <button class="chip is-active" type="button" data-filter="all">Tout</button>
+                <button class="chip" type="button" data-filter="trading">Trading</button>
+                <button class="chip" type="button" data-filter="data">Data / IA</button>
+                <button class="chip" type="button" data-filter="product">Produit</button>
+              </div>
+              <p class="muted" id="chipHint">
+                Astuce: clique sur un tag pour filtrer les compétences et projets.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="parcours">
+        <div class="container">
+          <div class="section__head">
+            <h2>Parcours</h2>
+            <p>Formation et points clés, dans l’ordre chronologique.</p>
+          </div>
+
+          <ol class="timeline" aria-label="Parcours">
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <p class="timeline__date">Septembre 2025 → Juin 2028</p>
+                <h3>Eugenia School</h3>
+                <p>
+                  Bachelor <strong>AI Applied to business</strong>, Data business no code · (septembre 2025 - juin 2028)
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <p class="timeline__date">Septembre 2023 → Juin 2025</p>
+                <h3>Université Paris-Est Créteil (UPEC)</h3>
+                <p>Licence, Physics · (septembre 2023 - juin 2025)</p>
+                <p class="muted">Baccalauréat, Physique · (septembre 2023 - juin 2025)</p>
+                <p class="muted">Deux années de licence en <strong>physique</strong> (ex étudiant en physique).</p>
+              </div>
+            </li>
+
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <p class="timeline__date">Septembre 2021 → Juin 2023</p>
+                <h3>Lycée Hélène Boucher</h3>
+                <p>Socle académique, méthode et discipline.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="competences">
+        <div class="container">
+          <div class="section__head">
+            <h2>Compétences</h2>
+            <p>Un mix trading, data, et construction d’outils.</p>
+          </div>
+
+          <div class="skills" id="skills">
+            <article class="skill" data-tags="trading" data-skill="risk">
+              <h3>Trading & Risk</h3>
+              <ul class="list">
+                <li>Gestion du risque, drawdown, sizing</li>
+                <li>Routines d’exécution & discipline</li>
+                <li>Financé sur FTMO (expérience prop firm)</li>
+              </ul>
+            </article>
+
+            <article class="skill" data-tags="data">
+              <h3>Data / IA appliquée</h3>
+              <ul class="list">
+                <li>Approche expérimentale (hypothèse → test)</li>
+                <li>Analyse de performance & métriques</li>
+                <li>Automatisation orientée workflow</li>
+              </ul>
+            </article>
+
+            <article class="skill" data-tags="product">
+              <h3>Produit & exécution</h3>
+              <ul class="list">
+                <li>Priorisation, itération, feedback</li>
+                <li>Documentation claire & livrables</li>
+                <li>Vision long terme et cohérence système</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="projets">
+        <div class="container">
+          <div class="section__head">
+            <h2>Projets</h2>
+            <p>Focus sur des systèmes utiles, mesurables, et maintenables.</p>
+          </div>
+
+          <div class="projects" id="projects">
+            <article class="project" data-tags="trading,data,product">
+              <div class="project__meta">
+                <p class="project__title">Axia — Bot de trading</p>
+                <p class="project__subtitle">Co-fondateur • Automatisation • Monitoring</p>
+              </div>
+              <p class="project__desc">
+                Axia est un bot de trading conçu pour aider à exécuter un process strict: règles, contrôle du risque et
+                suivi des performances.
+              </p>
+              <div class="project__actions">
+                <button class="btn btn--primary js-open-modal" type="button" data-modal="axia">
+                  Voir le détail
+                </button>
+                <button class="btn btn--ghost js-highlight" type="button" data-focus="risk">
+                  Mettre en avant le risk
+                </button>
+              </div>
+            </article>
+
+            <article class="project" data-tags="data">
+              <div class="project__meta">
+                <p class="project__title">Journal de trading (template KPI)</p>
+                <p class="project__subtitle">Structure • Qualité de décision • Amélioration continue</p>
+              </div>
+              <p class="project__desc">
+                Un modèle simple pour noter contexte, exécution, résultat, et extraire des KPIs (winrate, R:R, erreurs).
+              </p>
+              <div class="project__actions">
+                <button class="btn btn--ghost js-open-modal" type="button" data-modal="journal">
+                  Voir l’idée
+                </button>
+              </div>
+            </article>
+
+            <article class="project" data-tags="product">
+              <div class="project__meta">
+                <p class="project__title">Mini-système de workflow</p>
+                <p class="project__subtitle">Organisation • Priorisation • Exécution</p>
+              </div>
+              <p class="project__desc">
+                Un cadre d’exécution hebdomadaire: objectifs, tâches, revue, et itérations — pour garder un process net.
+              </p>
+              <div class="project__actions">
+                <button class="btn btn--ghost js-open-modal" type="button" data-modal="workflow">
+                  Voir le détail
+                </button>
+              </div>
+            </article>
+
+            <article class="project" data-tags="data,product">
+              <div class="project__meta">
+                <p class="project__title">Dashboard & reporting — Looker Studio</p>
+                <p class="project__subtitle">Analyse de données • Visualisation • KPIs</p>
+              </div>
+              <p class="project__desc">
+                Création d’un tableau de bord interactif dans Looker Studio pour suivre les indicateurs clés de performance
+                (trafic, conversion, acquisition). Le rapport est connecté à des sources de données structurées et
+                nettoyées dans Google Sheets / Excel.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--primary"
+                  href="https://lookerstudio.google.com/reporting/2b0bb49f-a81e-48a6-8ca1-72a0e87a21a3"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Ouvrir le dashboard
+                </a>
+                <a
+                  class="btn btn--ghost"
+                  href="../porte folio 2/looker studio.xlsx"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Voir les données (Excel)
+                </a>
+              </div>
+            </article>
+
+            <article class="project" data-tags="data">
+              <div class="project__meta">
+                <p class="project__title">Analyse SQL & exploration de données</p>
+                <p class="project__subtitle">Requêtes SQL • Segmentation • Insights</p>
+              </div>
+              <p class="project__desc">
+                Travail sur un ensemble de requêtes SQL pour extraire des indicateurs clés, segmenter les utilisateurs et
+                mettre en évidence des patterns utiles à la prise de décision.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--primary"
+                  href="../porte folio 2/sql (1).pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Consulter le document SQL (PDF)
+                </a>
+              </div>
+            </article>
+
+            <article class="project" data-tags="product,data">
+              <div class="project__meta">
+                <p class="project__title">Objectifs stratégiques & roadmap</p>
+                <p class="project__subtitle">Vision • Priorisation • Alignement</p>
+              </div>
+              <p class="project__desc">
+                Document de cadrage stratégique qui structure les objectifs à moyen/long terme, les chantiers prioritaires
+                et les indicateurs de succès associés.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--primary"
+                  href="../porte folio 2/Objectif stratégique.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Ouvrir le document (PDF)
+                </a>
+              </div>
+            </article>
+
+            <article class="project" data-tags="product">
+              <div class="project__meta">
+                <p class="project__title">Présentation growth hacking — Ascend</p>
+                <p class="project__subtitle">Acquisition • Expérimentation • Storytelling</p>
+              </div>
+              <p class="project__desc">
+                Présentation structurée autour d’un plan de growth hacking: canaux d’acquisition, boucles de croissance,
+                expérimentation et mise en place d’un suivi itératif.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--primary"
+                  href="../porte folio 2/Présentation Ascend_GrowthHacking.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Voir la présentation (PDF)
+                </a>
+              </div>
+            </article>
+
+            <article class="project" data-tags="data">
+              <div class="project__meta">
+                <p class="project__title">Analyse d’accidents — Dataset</p>
+                <p class="project__subtitle">Nettoyage de données • Exploration • Préparation</p>
+              </div>
+              <p class="project__desc">
+                Fichier de travail Excel contenant des données d’accidents, utilisé pour l’exploration, le nettoyage et
+                la préparation de futures analyses statistiques ou modèles.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--ghost"
+                  href="../porte folio 2/Copie de Accidents (1).xlsx"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Ouvrir le dataset (Excel)
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section__head">
+            <h2>Contact</h2>
+            <p>Discutons trading systématique, data, automatisation ou opportunités.</p>
+          </div>
+
+          <div class="contact">
+            <div class="contact__card">
+              <h3>Coordonnées</h3>
+              <div class="contact__grid">
+                <div class="contact__item">
+                  <span class="contact__label">Email</span>
+                  <a class="contact__value" href="mailto:drolldetrol@gmail.com">drolldetrol@gmail.com</a>
+                </div>
+                <div class="contact__item">
+                  <span class="contact__label">Téléphone</span>
+                  <a class="contact__value" href="tel:+33762654830">07 62 65 48 30</a>
+                </div>
+                <div class="contact__item">
+                  <span class="contact__label">LinkedIn</span>
+                  <a
+                    class="contact__value"
+                    href="https://www.linkedin.com/in/erwan-zouaoui-39843b2b7"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    erwan-zouaoui
+                  </a>
+                </div>
+                <div class="contact__item">
+                  <span class="contact__label">Localisation</span>
+                  <span class="contact__value">Paris & périphérie</span>
+                </div>
+                <div class="contact__item">
+                  <span class="contact__label">Adresse</span>
+                  <span class="contact__value">82 avenue Parmentier</span>
+                </div>
+              </div>
+
+              <div class="contact__actions">
+                <a class="btn btn--primary" href="mailto:drolldetrol@gmail.com?subject=Contact%20portfolio%20Erwan%20Zouaoui">
+                  Envoyer un email
+                </a>
+                <a class="btn btn--ghost" href="tel:+33762654830">Appeler</a>
+              </div>
+            </div>
+
+            <div class="contact__card contact__card--alt">
+              <h3>Petit message rapide</h3>
+              <form id="contactForm" class="form">
+                <label class="field">
+                  <span>Nom</span>
+                  <input name="name" type="text" autocomplete="name" placeholder="Ton nom" />
+                </label>
+                <label class="field">
+                  <span>Message</span>
+                  <textarea
+                    name="message"
+                    rows="4"
+                    placeholder="Ce que tu veux partager (opportunité, collaboration, question...)"
+                  ></textarea>
+                </label>
+                <button class="btn btn--primary" type="submit">Copier le message</button>
+                <p class="muted">
+                  Ce formulaire ne fait pas d’envoi (site statique). Il copie le texte pour que tu puisses le coller dans un email.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Erwan Zouaoui. Tous droits réservés.</p>
+        <p class="muted">Construit en HTML/CSS/JS (statique). Rien ici ne constitue un conseil financier.</p>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden>Copié.</div>
+
+    <!-- Modale -->
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal__overlay" data-close-modal></div>
+      <div class="modal__panel" role="document">
+        <div class="modal__head">
+          <h3 id="modalTitle">Détail</h3>
+          <button class="iconBtn iconBtn--close" type="button" aria-label="Fermer" data-close-modal>Fermer</button>
+        </div>
+        <div class="modal__body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
+
